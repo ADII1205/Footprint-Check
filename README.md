@@ -2,6 +2,8 @@
 
 A browser-local privacy review for profiles you own or manage. Add known public links, review what a signed-out visitor can see, and mark cleanup items as open or resolved.
 
+[Open the live demo](https://footprint-check.vercel.app/)
+
 ## Try locally
 
 Run `python3 -m http.server 8080` from this folder and open http://localhost:8080. Click **Try a fictional audit** for sample profiles. Run the tests with `node --test core.test.mjs`.
